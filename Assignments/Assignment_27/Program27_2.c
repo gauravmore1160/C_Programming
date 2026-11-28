@@ -1,4 +1,13 @@
-
+///////////////////////////////////////////////////////////////////
+//
+//  Function Name : ChkSmall
+//  Description   : Accepts a string and returns the count of lowercase characters in it
+//  Input         : String (char *)
+//  Output        : Integer (Count of small letters or -1 for invalid input)
+//  Author        : Gaurav More
+//  Date          : 29/11/2026
+//
+///////////////////////////////////////////////////////////////////
 #include<stdio.h>
 #include<stdlib.h>
 #include<string.h>

@@ -1,39 +1,45 @@
+///////////////////////////////////////////////////////////////////
+//
+//  Function Name : PrintRev
+//  Description   : Accepts a string and displays it in reverse order on the console
+//  Input         : String (char *)
+//  Output        : Reversed string printed on console
+//  Author        : Gaurav More
+//  Date          : 29/11/2026
+//
+///////////////////////////////////////////////////////////////////
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
 
-#include<stdio.h>
-#include<stdlib.h>
-#include<string.h>
-
-int ChkCapital(char *Arr)
+void PrintRev(char *Arr)
 {   
-    int iCnt=0;
-    int iCount=0;
+    int iCnt = 0;
+    int iLength = 0;
 
-    if(Arr[0]==-1)
+    if (Arr == NULL || Arr[0] == '\0')
     {
-        return -1;
+        printf("Invalid Input\n");
+        return;
     }
- 
-    for(iCnt=0;iCnt<=strlen(Arr);iCnt++)
+
+    iLength = strlen(Arr);
+
+    for (iCnt = iLength - 1; iCnt >= 0; iCnt--)
     {
-     if( Arr[iCnt] >='A' && Arr[iCnt] <='Z')
-     {
-     iCount++; 
-     }
+        printf("%c", Arr[iCnt]);
     }
-    return iCount;
+    printf("\n");
 }
  
 int main()
 {
-    char Arr[20];
-    int iRet=0;
-    int iLength=0;
+    char Arr[20] = {'\0'};
     
-    printf("Enter the String:");
-    scanf("%[^\n]s",&Arr);
+    printf("Enter the String: ");
+    scanf("%[^\n]s", Arr);
 
-    iRet=ChkCapital(Arr);
-    printf("Number of Capital Letters are:%d",iRet);
+    PrintRev(Arr);
 
     return EXIT_SUCCESS;
 }

@@ -1,4 +1,13 @@
-
+///////////////////////////////////////////////////////////////////
+//
+//  Function Name : ChkDiff
+//  Description   : Accepts a string and returns the difference between frequency of lowercase and uppercase characters
+//  Input         : String (char *)
+//  Output        : Integer (Small letters count - Capital letters count, or -1 for invalid input)
+//  Author        : Gaurav More
+//  Date          : 29/11/2026
+//
+///////////////////////////////////////////////////////////////////
 #include<stdio.h>
 #include<stdlib.h>
 #include<string.h>

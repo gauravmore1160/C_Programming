@@ -1,4 +1,13 @@
-
+///////////////////////////////////////////////////////////////////
+//
+//  Function Name : ChkVowel
+//  Description   : Accepts a string and checks whether it contains any vowel (a, e, i, o, u)
+//  Input         : String (char *)
+//  Output        : bool (true if vowel present, false otherwise)
+//  Author        : Gaurav More
+//  Date          : 29/11/2026
+//
+///////////////////////////////////////////////////////////////////
 #include<stdio.h>
 #include<stdlib.h>
 #include<string.h>
