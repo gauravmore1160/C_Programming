@@ -34,9 +34,6 @@ int ChkASCII(char ch)
      {
         return ch;
      }
-     
-
-   
 }
 
 int main()
